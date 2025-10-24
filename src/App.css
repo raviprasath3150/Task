@@ -1,0 +1,47 @@
+.border-blue {
+  border: 1px solid blue;
+  padding: 1rem 1rem 0;
+  border-radius: 5px;
+
+}
+
+.cursor-pointer{
+  cursor: pointer;
+}
+
+.custom-dropdown {
+  border: 1px solid gainsboro !important;
+  padding: 5px 10px !important;
+  border-radius: 5px !important;
+  outline: none !important;
+}
+
+button{
+  border: none !important;
+}
+
+.add-row{
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+  color: #41B494;
+}
+
+.save_segment{
+  padding: 10px 20px !important;
+  background-color:black !important;
+}
+
+.saving_segment{
+  background-color: #39AEBC;
+  width: 100%;
+  padding: 1rem;
+  color: white !important;
+  display: flex;
+  align-items: center;
+}
+
+.footer{
+  background-color: #F6F6F6;
+
+}
